@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python mcp-server/server.py --help)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(.venv/bin/python mcp-host/host.py \"What is 2 to the power of 10, and what is the weather in Paris?\" 2>&1)"
+    ]
+  }
+}

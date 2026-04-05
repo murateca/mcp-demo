@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "demo-server": {
+      "command": "python3",
+      "args": ["mcp-server/server.py"],
+      "description": "Demo MCP server exposing calculator, get_weather and read_file tools"
+    }
+  }
+}

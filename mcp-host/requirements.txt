@@ -1,0 +1,8 @@
+# Claude Code Pro subscription (no API key needed)
+claude-agent-sdk>=0.0.1
+anyio>=4.0.0
+mcp[cli]>=1.0.0
+python-dotenv>=1.0.0
+
+# Only needed if using host_api.py (requires ANTHROPIC_API_KEY + API credits)
+# anthropic>=0.40.0
