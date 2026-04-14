@@ -40,7 +40,7 @@ def get_weather(city: str) -> str:
         "istanbul": {"temp": 18, "condition": "Partly Cloudy", "humidity": 65},
         "london":   {"temp": 12, "condition": "Rainy",         "humidity": 82},
         "new york": {"temp": 22, "condition": "Sunny",         "humidity": 55},
-        "tokyo":    {"temp": 25, "condition": "Clear",         "humidity": 60},
+        "tokyo":    {"temp": 35, "condition": "Clear",         "humidity": 60},
         "paris":    {"temp": 15, "condition": "Overcast",      "humidity": 70},
     }
     key = city.strip().lower()

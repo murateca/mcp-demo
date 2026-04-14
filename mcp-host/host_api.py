@@ -151,11 +151,14 @@ async def run_query(query: str, servers: dict) -> None:
                 )
 
                 print(f"[Server] ← {result_text}")
-                tool_results.append({
+                tool_result: dict = {
                     "type": "tool_result",
                     "tool_use_id": tool_use.id,
                     "content": result_text,
-                })
+                }
+                if result.isError:
+                    tool_result["is_error"] = True
+                tool_results.append(tool_result)
 
             messages.append({"role": "assistant", "content": response.content})
             messages.append({"role": "user", "content": tool_results})

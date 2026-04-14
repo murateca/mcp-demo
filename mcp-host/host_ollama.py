@@ -131,6 +131,7 @@ async def run_query(query: str, servers: dict) -> None:
                 messages.append({
                     "role": "tool",
                     "content": result_text,
+                    **({"is_error": True} if result.isError else {}),
                 })
 
     finally:

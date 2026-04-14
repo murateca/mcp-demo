@@ -1,0 +1,10 @@
+Hello from the MCP demo!
+
+This file was created to test the read_file tool.
+It contains some sample data:
+
+- Item 1: Apple
+- Item 2: Banana
+- Item 3: Cherry
+
+Fun fact: The MCP server can read any text file on the filesystem.
